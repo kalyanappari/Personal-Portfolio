@@ -3,384 +3,670 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sai Kalyan's Professional Portfolio</title>
+    <title>N V M Sai Kalyan Appari | Java Full Stack Developer</title>
+    <meta name="description" content="Portfolio of N V M Sai Kalyan Appari — Capgemini-trained Java Full Stack Developer skilled in Spring Boot, Angular, Microservices, Docker, GenAI, and Cloud.">
+    <meta name="keywords" content="Java Full Stack Developer, Spring Boot, Angular, Microservices, Docker, AWS, GenAI, LangChain, Capgemini Training">
+    <meta name="author" content="N V M Sai Kalyan Appari">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script src="https://cdn.jsdelivr.net/npm/three@0.132.2/build/three.min.js"></script>
+    <!-- Devicons (brand-colored tech logos) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    <!-- Stylesheet -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Header (unchanged) -->
-    <header>
-        <div class="container">
-            <div class="header-inner">
-                <a href="#" class="logo">kalyan's<span> Portfolio</span></a>
-                <ul class="nav-links">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#education">Education</a></li>
-                    <li><a href="#certifications">Certifications</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#internships">Internships</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-                <div class="hamburger">
-                    <div></div>
-                    <div></div>
-                    <div></div>
-                </div>
-                <button id="themeToggle" class="theme-toggle">
+
+<!-- ══ HEADER ══════════════════════════════════════════════ -->
+<header id="mainHeader">
+    <div class="container">
+        <div class="header-inner">
+            <a href="#home" class="logo">kalyan's<span> Portfolio</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#training">Training</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#internships">Internship</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="header-controls">
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
                     <i class="fas fa-moon"></i>
                 </button>
+                <div class="hamburger" id="hamburger" aria-label="Menu">
+                    <div></div><div></div><div></div>
+                </div>
             </div>
         </div>
-    </header>
+    </div>
+</header>
 
-    <!-- Enhanced 3D Hero Section -->
-    <section id="home" class="hero-3d">
-        <canvas id="hero-3d-bg"></canvas>
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <!-- Inside your hero-text div -->
-                    <h1>Hi, I'm <span id="animated-name" class="typing-cursor"></span></h1>
-                    <p>Passionate Machine Learning Engineer skilled in building and deploying intelligent models. Experienced in Python, scikit-learn, and TensorFlow, with a focus on NLP and anomaly detection. Committed to solving real-world problems through data-driven approaches.</p>
-                    <div class="hero-btns">
-                        <a href="https://drive.google.com/uc?export=download&id=1MQNOcsd1-OhoMxHFredWGlkovuCBInjd" class="btn btn-download" id="downloadCv" target="_blank">Download CV</a>
-                        <a href="#contact" class="btn">Contact Me</a>
-                    </div>
-                    <div class="social-icons">
-                        <a href="https://github.com/kalyanappari"><i class="fab fa-github"></i></a>
-                        <a href="www.linkedin.com/in/kalyanappari"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="https://x.com/KalyanAppari3"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <img src="img/projects/me.jpg" alt="Profile Image">
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- About Section -->
-    <section id="about" class="section">
-        <div class="container">
-            <div class="section-title">
-                <h2>About Me</h2>
-            </div>
-            <div class="about-content">
-                <div class="about-image">
-                    <img src="img/projects/3964906.jpg" alt="About Me">
-                </div>
-                <div class="about-text">
-                    <h3>Who am I?</h3>
-                    <p>I'm a Machine Learning Engineer with a Bachelor's degree in Computer Science and a recent specialization in Machine Learning. I'm passionate about building intelligent systems that use data to solve complex problems and create real-world impact.</p>
-                    <p>I began my journey in machine learning during my academic studies, and I've since developed a strong foundation in algorithms, data analysis, and model development. I've worked on projects involving natural language processing (NLP), recommendation systems, and anomaly detection, and I’m eager to continue growing my skills and applying them to real-world challenges.</p>
-                    <p>When I'm not working with data and algorithms, you can find me playing cricket, learning new things, or experimenting with new recipes in the kitchen.</p>
-                    
-                    <div class="skills">
-                        <h3>My Skills</h3>
-                        <div class="skill-item">
-                            <div class="skill-name">
-                                <span>Python</span>
-                                <span>90%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 95%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-name">
-                                <span>Java</span>
-                                <span>90%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 90%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-name">
-                                <span>HTML/CSS</span>
-                                <span>85%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 90%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-name">
-                                <span>ML/NLP</span>
-                                <span>80%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 85%;"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-name">
-                                <span>DSA</span>
-                                <span>80%</span>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress" style="width: 80%;"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-   <!-- Education Section -->
-<section id="education" class="section">
+<!-- ══ HERO ════════════════════════════════════════════════ -->
+<section id="home" class="hero-3d">
+    <canvas id="hero-3d-bg"></canvas>
     <div class="container">
-        <div class="section-title">
-            <h2>My Education</h2>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Available for Opportunities
+                </div>
+                <h1>Hi, I'm <span class="name-highlight typing-cursor" id="animated-name"></span></h1>
+                <p class="hero-subtitle">Java Full Stack Developer &amp; AI/GenAI Enthusiast</p>
+
+                <!-- Tech stack pills -->
+                <div class="hero-stack-pills">
+                    <span class="hero-stack-pill java"><i class="devicon-java-plain colored"></i> Java 21</span>
+                    <span class="hero-stack-pill spring"><i class="devicon-spring-plain colored"></i> Spring Boot</span>
+                    <span class="hero-stack-pill angular"><i class="devicon-angularjs-plain colored"></i> Angular</span>
+                    <span class="hero-stack-pill docker"><i class="devicon-docker-plain colored"></i> Docker</span>
+                </div>
+
+                <p>Capgemini-trained Java Full Stack Developer building production-grade <strong>microservices with Spring Boot &amp; Angular</strong>. Also engineering intelligent <strong>GenAI &amp; RAG systems</strong> with LangChain and deploying them on AWS.</p>
+
+                <div class="hero-btns">
+                    <a href="https://drive.google.com/uc?export=download&id=1MQNOcsd1-OhoMxHFredWGlkovuCBInjd"
+                       class="btn btn-download" id="downloadCv" target="_blank">
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="fas fa-paper-plane"></i> Let's Talk
+                    </a>
+                </div>
+
+                <div class="social-icons">
+                    <a href="https://github.com/kalyanappari" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/kalyanappari/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://x.com/KalyanAppari3" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="mailto:asaikalyan2005@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <img src="img/projects/anime_dev.png" alt="N V M Sai Kalyan Appari – Java Full Stack Developer">
+                    <div class="hero-stat-chips">
+                        <div class="hero-stat-chip">
+                            <div class="num">5+</div>
+                            <div class="lbl">Projects</div>
+                        </div>
+                        <div class="hero-stat-chip">
+                            <div class="num">7+</div>
+                            <div class="lbl">Certs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-        
-        <div class="education-container">
-            <!-- Bachelor's Degree -->
-            <div class="education-item">
-                <div class="education-icon">
-                    <i class="fas fa-university"></i>
+    </div>
+</section>
+
+<!-- ══ ABOUT ═══════════════════════════════════════════════ -->
+<section id="about" class="section mid-bg">
+    <div class="container">
+        <div class="section-title reveal">
+            <span class="eyebrow">Get to Know Me</span>
+            <h2>About Me</h2>
+            <div class="title-decor"><span class="title-dot"></span></div>
+        </div>
+        <div class="about-content">
+            <div class="about-image reveal">
+                <div class="about-img-frame">
+                    <img src="img/projects/3964906.jpg" alt="About Kalyan">
                 </div>
-                <div class="education-content">
-                    <span class="education-year">2022 - 2026</span>
-                    <h3>Bachelor of Technology in Computer Science</h3>
-                    <p class="education-institution">Lovely Professional University, Phagwara, Punjab, India</p>
-                    <ul class="education-details">
-                        <li><i class="fas fa-check"></i> Gained strong foundation in programming, algorithms, and data structures</li>
-                        <li><i class="fas fa-check"></i> Specialized in computer networks and software engineering</li>
-                        <li><i class="fas fa-check"></i> Developed practical skills through hands-on projects and labs</li>
-                        <li><i class="fas fa-check"></i> Participated in technical workshops and coding competitions</li>
+            </div>
+            <div class="about-text reveal">
+                <span class="section-eyebrow">Who am I?</span>
+                <h3>Java Full Stack Developer &amp; AI Innovator</h3>
+
+                <div class="core-identity-bar">
+                    <i class="fas fa-award"></i>
+                    <span>Capgemini Java Full Stack Training (Dec 2025 – May 2026) &nbsp;|&nbsp; B.Tech CSE &nbsp;|&nbsp; CGPA: 8.17</span>
+                </div>
+
+                <p>I'm <strong>N V M Sai Kalyan Appari</strong>, a passionate Java Full Stack Developer with a B.Tech in Computer Science from Lovely Professional University. I specialize in architecting <strong>scalable enterprise-grade microservices</strong> using Spring Boot &amp; Angular.</p>
+                <p>Through my <strong>5-month Capgemini industry training</strong>, I built 12-service distributed systems with JWT/RBAC security, Docker CI/CD pipelines, and production-grade observability stacks (Prometheus, Grafana, Zipkin).</p>
+                <p>Beyond Java, I'm also passionate about <strong>Generative AI &amp; RAG systems</strong> — building intelligent chatbots and ML pipelines with LangChain, FAISS, and AWS EC2 deployments.</p>
+
+                <div class="about-meta">
+                    <div class="meta-item"><i class="fas fa-map-marker-alt"></i> Amalapuram, Andhra Pradesh</div>
+                    <div class="meta-item"><i class="fas fa-graduation-cap"></i> B.Tech CSE — LPU, CGPA 8.17</div>
+                    <div class="meta-item"><i class="fas fa-code"></i> Java, Spring Boot, Angular</div>
+                    <div class="meta-item"><i class="fas fa-robot"></i> GenAI &amp; LangChain</div>
+                    <div class="meta-item"><i class="fas fa-cloud"></i> Docker, AWS, Azure</div>
+                    <div class="meta-item"><i class="fas fa-envelope"></i> asaikalyan2005@gmail.com</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ══ SKILLS ═══════════════════════════════════════════════ -->
+<section id="skills" class="section dark-bg">
+    <div class="container">
+        <div class="section-title reveal">
+            <span class="eyebrow">Technical Arsenal</span>
+            <h2>Skills</h2>
+            <div class="title-decor"><span class="title-dot"></span></div>
+        </div>
+
+        <!-- ── Java Full Stack Core Banner ── -->
+        <div class="stack-core-banner reveal">
+            <div class="stack-banner-header">
+                <div class="stack-banner-label">
+                    <i class="fas fa-layer-group"></i>
+                    Java Full Stack Core Technologies
+                </div>
+                <span class="stack-banner-tagline">Capgemini Industry-Grade Training</span>
+            </div>
+
+            <div class="core-tech-row">
+                <div class="core-tech-card">
+                    <i class="devicon-java-plain colored core-tech-icon"></i>
+                    <span class="core-tech-name">Java 21</span>
+                    <span class="core-tech-level expert">Expert</span>
+                </div>
+                <div class="core-tech-card">
+                    <i class="devicon-spring-plain colored core-tech-icon"></i>
+                    <span class="core-tech-name">Spring Boot</span>
+                    <span class="core-tech-level expert">Expert</span>
+                </div>
+                <div class="core-tech-card">
+                    <i class="devicon-angularjs-plain colored core-tech-icon"></i>
+                    <span class="core-tech-name">Angular</span>
+                    <span class="core-tech-level advanced">Advanced</span>
+                </div>
+                <div class="core-tech-card">
+                    <i class="devicon-docker-plain colored core-tech-icon"></i>
+                    <span class="core-tech-name">Docker</span>
+                    <span class="core-tech-level advanced">Advanced</span>
+                </div>
+                <div class="core-tech-card">
+                    <i class="devicon-typescript-plain colored core-tech-icon"></i>
+                    <span class="core-tech-name">TypeScript</span>
+                    <span class="core-tech-level advanced">Advanced</span>
+                </div>
+                <div class="core-tech-card">
+                    <i class="devicon-mysql-plain colored core-tech-icon"></i>
+                    <span class="core-tech-name">MySQL</span>
+                    <span class="core-tech-level advanced">Advanced</span>
+                </div>
+            </div>
+
+            <div class="stack-flow">
+                <span class="stack-flow-pill backend"><i class="fas fa-server"></i> Backend: Java + Spring Boot + Spring Cloud</span>
+                <span class="stack-flow-arrow"><i class="fas fa-arrow-right"></i></span>
+                <span class="stack-flow-pill frontend"><i class="fab fa-angular"></i> Frontend: Angular + TypeScript</span>
+                <span class="stack-flow-arrow"><i class="fas fa-arrow-right"></i></span>
+                <span class="stack-flow-pill devops"><i class="fab fa-docker"></i> DevOps: Docker + GitHub Actions</span>
+                <span class="stack-flow-arrow"><i class="fas fa-arrow-right"></i></span>
+                <span class="stack-flow-pill ai"><i class="fas fa-robot"></i> AI: LangChain + GenAI</span>
+            </div>
+        </div>
+
+        <!-- ── Extended Skills by Domain ── -->
+        <div class="skills-domain-grid">
+
+            <!-- Domain 1: Backend & Databases -->
+            <div class="domain-card reveal">
+                <div class="domain-header">
+                    <div class="domain-icon-wrap cyan"><i class="fas fa-server"></i></div>
+                    <h4>Backend &amp; Databases</h4>
+                </div>
+                <div class="domain-icons">
+                    <div class="di-item"><i class="devicon-spring-plain colored"></i><span>Spring Cloud</span></div>
+                    <div class="di-item"><i class="devicon-redis-plain colored"></i><span>Redis</span></div>
+                    <div class="di-item"><i class="devicon-mysql-plain colored"></i><span>MySQL</span></div>
+                    <div class="di-item"><i class="fas fa-exchange-alt" style="color:#f70; font-size:1.8rem;"></i><span>RabbitMQ</span></div>
+                    <div class="di-item"><i class="fas fa-lock" style="color:#00d4ff; font-size:1.8rem;"></i><span>JWT/RBAC</span></div>
+                    <div class="di-item"><i class="fas fa-sitemap" style="color:#00d4ff; font-size:1.8rem;"></i><span>Microservices</span></div>
+                </div>
+            </div>
+
+            <!-- Domain 2: DevOps & Cloud -->
+            <div class="domain-card reveal">
+                <div class="domain-header">
+                    <div class="domain-icon-wrap purple"><i class="fas fa-cloud-upload-alt"></i></div>
+                    <h4>DevOps &amp; Cloud</h4>
+                </div>
+                <div class="domain-icons">
+                    <div class="di-item"><i class="devicon-github-original" style="color:#e8edf5; font-size:1.8rem;"></i><span>GitHub Actions</span></div>
+                    <div class="di-item"><i class="fab fa-aws" style="color:#ff9900; font-size:1.8rem;"></i><span>AWS EC2</span></div>
+                    <div class="di-item"><i class="devicon-azure-plain colored"></i><span>Azure</span></div>
+                    <div class="di-item"><i class="devicon-nginx-original colored"></i><span>Nginx</span></div>
+                    <div class="di-item"><i class="devicon-git-plain colored"></i><span>Git</span></div>
+                    <div class="di-item"><i class="fas fa-code-branch" style="color:#7c4dff; font-size:1.8rem;"></i><span>CI/CD</span></div>
+                </div>
+            </div>
+
+            <!-- Domain 3: Monitoring & Quality -->
+            <div class="domain-card reveal">
+                <div class="domain-header">
+                    <div class="domain-icon-wrap green"><i class="fas fa-chart-line"></i></div>
+                    <h4>Monitoring &amp; Quality</h4>
+                </div>
+                <div class="domain-icons">
+                    <div class="di-item"><i class="fas fa-fire" style="color:#e6522c; font-size:1.8rem;"></i><span>Prometheus</span></div>
+                    <div class="di-item"><i class="fas fa-chart-area" style="color:#f46800; font-size:1.8rem;"></i><span>Grafana</span></div>
+                    <div class="di-item"><i class="fas fa-search" style="color:#00d4ff; font-size:1.8rem;"></i><span>Zipkin</span></div>
+                    <div class="di-item"><i class="fas fa-scroll" style="color:#00e676; font-size:1.8rem;"></i><span>Loki</span></div>
+                    <div class="di-item"><i class="fas fa-shield-alt" style="color:#4d9eff; font-size:1.8rem;"></i><span>SonarCloud</span></div>
+                    <div class="di-item"><i class="fas fa-vial" style="color:#00e676; font-size:1.8rem;"></i><span>JaCoCo</span></div>
+                </div>
+            </div>
+
+            <!-- Domain 4: AI & GenAI -->
+            <div class="domain-card reveal">
+                <div class="domain-header">
+                    <div class="domain-icon-wrap gold"><i class="fas fa-robot"></i></div>
+                    <h4>AI &amp; GenAI</h4>
+                </div>
+                <div class="domain-icons">
+                    <div class="di-item"><i class="devicon-python-plain colored"></i><span>Python</span></div>
+                    <div class="di-item"><i class="fas fa-link" style="color:#f0a500; font-size:1.8rem;"></i><span>LangChain</span></div>
+                    <div class="di-item"><i class="fas fa-search-plus" style="color:#f0a500; font-size:1.8rem;"></i><span>FAISS/RAG</span></div>
+                    <div class="di-item"><i class="devicon-tensorflow-original colored"></i><span>TensorFlow</span></div>
+                    <div class="di-item"><i class="fas fa-brain" style="color:#7c4dff; font-size:1.8rem;"></i><span>Keras</span></div>
+                    <div class="di-item"><i class="fas fa-language" style="color:#00d4ff; font-size:1.8rem;"></i><span>NLP</span></div>
+                </div>
+            </div>
+
+            <!-- Domain 5: Languages & Tools -->
+            <div class="domain-card reveal">
+                <div class="domain-header">
+                    <div class="domain-icon-wrap cyan"><i class="fas fa-code"></i></div>
+                    <h4>Languages &amp; Tools</h4>
+                </div>
+                <div class="domain-icons">
+                    <div class="di-item"><i class="devicon-java-plain colored"></i><span>Java</span></div>
+                    <div class="di-item"><i class="devicon-python-plain colored"></i><span>Python</span></div>
+                    <div class="di-item"><i class="devicon-typescript-plain colored"></i><span>TypeScript</span></div>
+                    <div class="di-item"><i class="fas fa-database" style="color:#00d4ff; font-size:1.8rem;"></i><span>SQL</span></div>
+                    <div class="di-item"><i class="devicon-vscode-plain colored"></i><span>VS Code</span></div>
+                    <div class="di-item"><i class="devicon-intellij-plain colored"></i><span>IntelliJ</span></div>
+                </div>
+            </div>
+
+            <!-- Domain 6: Technical Concepts -->
+            <div class="domain-card reveal">
+                <div class="domain-header">
+                    <div class="domain-icon-wrap gold"><i class="fas fa-project-diagram"></i></div>
+                    <h4>Technical Concepts</h4>
+                </div>
+                <div class="domain-icons">
+                    <div class="di-item"><i class="fas fa-sitemap" style="color:#f0a500; font-size:1.8rem;"></i><span>Microservices</span></div>
+                    <div class="di-item"><i class="fas fa-plug" style="color:#f0a500; font-size:1.8rem;"></i><span>REST APIs</span></div>
+                    <div class="di-item"><i class="fas fa-stream" style="color:#7c4dff; font-size:1.8rem;"></i><span>Event-Driven</span></div>
+                    <div class="di-item"><i class="fas fa-project-diagram" style="color:#00d4ff; font-size:1.8rem;"></i><span>DSA</span></div>
+                    <div class="di-item"><i class="fas fa-chart-bar" style="color:#f0a500; font-size:1.8rem;"></i><span>Streamlit</span></div>
+                    <div class="di-item"><i class="fas fa-robot" style="color:#7c4dff; font-size:1.8rem;"></i><span>Generative AI</span></div>
+                </div>
+            </div>
+
+        </div><!-- /.skills-domain-grid -->
+    </div>
+</section>
+
+<!-- ══ EDUCATION ════════════════════════════════════════════ -->
+<section id="education" class="section mid-bg">
+    <div class="container">
+        <div class="section-title reveal">
+            <span class="eyebrow">Academic Journey</span>
+            <h2>Education</h2>
+            <div class="title-decor"><span class="title-dot"></span></div>
+        </div>
+
+        <div class="edu-timeline">
+
+            <!-- B.Tech LPU -->
+            <div class="edu-card featured reveal">
+                <div class="edu-left">
+                    <div class="edu-icon-circle cyan">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="edu-year-tag">Aug 2022<br>– Present</div>
+                    <span class="cgpa-badge">8.17 CGPA</span>
+                </div>
+                <div class="edu-right">
+                    <div class="edu-degree">B.Tech — Computer Science &amp; Engineering</div>
+                    <p class="edu-institution">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Lovely Professional University, Punjab, India
+                    </p>
+                    <ul class="edu-details">
+                        <li><i class="fas fa-check-circle"></i> Consistent academic excellence with <strong>CGPA 8.17</strong> across all semesters</li>
+                        <li><i class="fas fa-check-circle"></i> Core coursework: Algorithms, DSA, Software Engineering, Computer Networks, OS</li>
+                        <li><i class="fas fa-check-circle"></i> Specialized in <strong>Machine Learning, AI, and Full Stack Development</strong> through hands-on projects</li>
+                        <li><i class="fas fa-check-circle"></i> Active in technical workshops, coding competitions, and hackathons</li>
                     </ul>
                 </div>
             </div>
-            
-            <!-- Intermediate Education -->
-            <div class="education-item">
-                <div class="education-icon">
-                    <i class="fas fa-school"></i>
+
+            <!-- Intermediate -->
+            <div class="edu-card reveal">
+                <div class="edu-left">
+                    <div class="edu-icon-circle gold">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="edu-year-tag">2020<br>– 2022</div>
                 </div>
-                <div class="education-content">
-                    <span class="education-year">2020 - 2022</span>
-                    <h3>Intermediate of Education (MPC)</h3>
-                    <p class="education-institution">Aditya Junior College, Amalapuram, Konaseema, A.P</p>
-                    <ul class="education-details">
-                        <li><i class="fas fa-check"></i> Developed strong analytical skills in Mathematics</li>
-                        <li><i class="fas fa-check"></i> Gained foundational knowledge in computer-related subjects</li>
-                        <li><i class="fas fa-check"></i> Cultivated problem-solving abilities through science curriculum</li>
+                <div class="edu-right">
+                    <div class="edu-degree">Intermediate of Education (MPC)</div>
+                    <p class="edu-institution">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Aditya Junior College, Amalapuram, Konaseema, A.P
+                    </p>
+                    <ul class="edu-details">
+                        <li><i class="fas fa-check-circle"></i> Strong analytical foundation in Mathematics, Physics, Chemistry</li>
+                        <li><i class="fas fa-check-circle"></i> Developed systematic problem-solving skills through science curriculum</li>
+                        <li><i class="fas fa-check-circle"></i> Built logical reasoning skills essential for engineering and programming</li>
                     </ul>
                 </div>
             </div>
-            
+
             <!-- High School -->
-            <div class="education-item">
-                <div class="education-icon">
-                    <i class="fas fa-book-open"></i>
+            <div class="edu-card reveal">
+                <div class="edu-left">
+                    <div class="edu-icon-circle gold">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <div class="edu-year-tag">2010<br>– 2020</div>
                 </div>
-                <div class="education-content">
-                    <span class="education-year">2010 - 2020</span>
-                    <h3>Strong Foundation In Education</h3>
-                    <p class="education-institution">M T P High School, Amalapuram, Konaseema, A.P</p>
-                    <ul class="education-details">
-                        <li><i class="fas fa-check"></i> Built strong academic foundation across all subjects</li>
-                        <li><i class="fas fa-check"></i> Developed discipline and passion for learning</li>
-                        <li><i class="fas fa-check"></i> Participated in extracurricular activities</li>
-                        <li><i class="fas fa-check"></i> Played key role in shaping character and values</li>
+                <div class="edu-right">
+                    <div class="edu-degree">Secondary School Education (SSC)</div>
+                    <p class="edu-institution">
+                        <i class="fas fa-map-marker-alt"></i>
+                        M T P High School, Amalapuram, Konaseema, A.P
+                    </p>
+                    <ul class="edu-details">
+                        <li><i class="fas fa-check-circle"></i> Built a strong academic foundation across all core subjects</li>
+                        <li><i class="fas fa-check-circle"></i> Developed discipline, curiosity, and a lifelong passion for learning</li>
+                        <li><i class="fas fa-check-circle"></i> Active participation in extracurricular activities and competitions</li>
                     </ul>
                 </div>
             </div>
+
         </div>
     </div>
 </section>
 
-    <section id="certifications" class="section">
-        <div class="container">
-            <div class="section-title">
-                <h2>My Certifications</h2>
-            </div>
-            <div class="certifications-container">
-                <!-- IBM DevOps Certification -->
-                <div class="certification-card">
-                    <div class="certification-img">
-                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="IBM DevOps and Software Engineer">
-                    </div>
-                    <div class="certification-content">
-                        <h3>IBM DevOps and Software Engineer</h3>
-                        <p>Equipped me with the knowledge to manage software projects effectively, collaborate within cross-functional teams, and deliver high-quality software efficiently.</p>
-                        <div class="certification-date">
-                            <i class="far fa-calendar-alt"></i>
-                            <span>Issued: August - November 2024</span>
-                        </div>
-                        <span>Coursera, Online, India</span>
-                    </div>
-                </div>
-    
-                <!-- Cloud Computing Certification -->
-                <div class="certification-card">
-                    <div class="certification-img">
-                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Cloud Computing">
-                    </div>
-                    <div class="certification-content">
-                        <h3>Cloud Computing</h3>
-                        <p>Gained practical knowledge of cloud technologies that are essential in today's digital landscape, preparing me to work with cloud-based solutions in real-world projects.</p>
-                        <div class="certification-date">
-                            <i class="far fa-calendar-alt"></i>
-                            <span>Issued: July - December 2024</span>
-                        </div>
-                        <span>NPTEL, Swayam, India</span>
-                    </div>
-                </div>
-    
-                <!-- Algorithms Certification -->
-                <div class="certification-card">
-                    <div class="certification-img">
-                        <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Dynamic Programming and Greedy Algorithms">
-                    </div>
-                    <div class="certification-content">
-                        <h3>Dynamic Programming and Greedy Algorithms</h3>
-                        <p>Strengthened my problem-solving skills and my ability to approach algorithmic challenges systematically.</p>
-                        <div class="certification-date">
-                            <i class="far fa-calendar-alt"></i>
-                            <span>Issued: January - April 2024</span>
-                        </div>
-                        <span>Coursera, Online, India</span>
-                    </div>
-                </div>
-    
-                <!-- Machine Learning Certification -->
-                <div class="certification-card">
-                    <div class="certification-img">
-                        <img src="https://images.unsplash.com/photo-1535378917042-10a22c95931a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Machine Learning">
-                    </div>
-                    <div class="certification-content">
-                        <h3>Machine Learning</h3>
-                        <p>Learned how to apply machine learning techniques to solve practical problems in various domains, from healthcare to finance, preparing me to work effectively in the field of AI and machine learning.</p>
-                        <div class="certification-date">
-                            <i class="far fa-calendar-alt"></i>
-                            <span>Issued: March - August 2023</span>
-                        </div>
-                        <span>Simple Learn, Online, India</span>
-                    </div>
-                </div>
-    
-                <!-- Front End Development Certification -->
-                <div class="certification-card">
-                    <div class="certification-img">
-                        <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Front End Development">
-                    </div>
-                    <div class="certification-content">
-                        <h3>Explore a Career in Front End Development</h3>
-                        <p>Learned to combine creativity with technical skills to build visually appealing and responsive websites and applications. Proficient in HTML, CSS, JavaScript, and modern frameworks like React, Angular, and Vue.js.</p>
-                        <div class="certification-date">
-                            <i class="far fa-calendar-alt"></i>
-                            <span>Issued: January - April 2023</span>
-                        </div>
-                        <span>LinkedIn, Online, India</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    
-<!-- Projects Section -->
-<section id="projects" class="section">
+<!-- ══ TRAINING (CAPGEMINI) ════════════════════════════════ -->
+<section id="training" class="section dark-bg">
     <div class="container">
-        <div class="section-title">
-            <h2>My Projects</h2>
+        <div class="section-title reveal">
+            <span class="eyebrow">Industry Experience</span>
+            <h2>Professional Training</h2>
+            <div class="title-decor"><span class="title-dot"></span></div>
         </div>
-        <div class="projects-container">
-            <!-- Movie Recommendation System -->
-            <div class="project-card">
-                <div class="project-img">
-                    <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Movie Recommendation System">
-                    <div class="project-links">
-                        <a href="https://github.com/kalyanappari/Movie-Recommended-System" aria-label="GitHub Repository"><i class="fab fa-github"></i></a>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <h3>Movie Recommendation System</h3>
-                    <p>Built a real-time movie recommendation system using collaborative and content-based filtering techniques. Applied matrix factorization via Singular Value Decomposition (SVD) to extract latent user and movie features. Integrated with Streamlit to provide an interactive UI for users to get movie suggestions based on their ratings and preferences.</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Streamlit</span>
-                        <span class="tech-tag">Scikit-learn</span>
-                        <span class="tech-tag">Pandas</span>
-                    </div>
-                </div>
-            </div>
 
-            <!-- Indian Language Classification -->
-            <div class="project-card">
-                <div class="project-img">
-                    <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Indian Language Classification">
-                    <div class="project-links">
-                        <a href="https://github.com/kalyanappari/NLP-Project-Deployment" aria-label="GitHub Repository"><i class="fab fa-github"></i></a>
+        <div class="training-card reveal">
+            <div class="training-header">
+                <div class="training-logo">
+                    <div class="training-logo-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="training-company">
+                        <h3>Capgemini</h3>
+                        <div class="role">Java Full Stack Developer Training Program</div>
                     </div>
                 </div>
-                <div class="project-content">
-                    <h3>Indian Language Classification</h3>
-                    <p>Developed an NLP-based classification model that detects Indian languages from user input using character-level n-grams and TF-IDF features. Achieved over 94% accuracy across 22+ regional languages. Integrated Flask for backend APIs and containerized the model using Docker for easy deployment in a chatbot interface.</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">NLP</span>
-                        <span class="tech-tag">Docker</span>
-                        <span class="tech-tag">TensorFlow</span>
-                        <span class="tech-tag">Flask</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Financial Fraud Detection -->
-            <div class="project-card">
-                <div class="project-img">
-                    <img src="https://images.unsplash.com/photo-1621761191319-c6fb62004040?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Financial Fraud Detection">
-                    <div class="project-links">
-                        <a href="https://github.com/kalyanappari/Financial-Fraud-Detection" aria-label="GitHub Repository"><i class="fab fa-github"></i></a>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <h3>Financial Fraud Detection</h3>
-                    <p>Implemented a machine learning pipeline to detect fraudulent banking transactions using unsupervised anomaly detection techniques like Isolation Forest. Performed extensive data preprocessing and feature engineering to enhance detection accuracy. Also experimented with neural network models and deployed the solution on AWS for scalable processing.</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Machine Learning</span>
-                        <span class="tech-tag">PySpark</span>
-                        <span class="tech-tag">AWS</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-    <!-- Internships Section -->
-<section id="internships" class="section">
-    <div class="container">
-        <div class="section-title">
-            <h2>Internship Experience</h2>
-        </div>
-        <div class="internship-card">
-            <div class="internship-header">
-                <h3>AI/ML Intern</h3>
-                <span class="internship-date">
+                <div class="training-date">
                     <i class="far fa-calendar-alt"></i>
-                    TechSaksham - Microsoft & SAP (Virtual)
-                </span>
+                    Dec 17, 2025 &ndash; May 20, 2026 &nbsp;|&nbsp; 5 Months
+                </div>
             </div>
-            <div class="internship-company">
-                <i class="fas fa-laptop-code"></i>
-                AICTE Partnership Program
+
+            <div class="training-body">
+                <div class="training-col">
+                    <h4 class="cyan-h4"><i class="fas fa-list-check"></i> &nbsp;Program Highlights</h4>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Intensive 5-month industry-grade Java Full Stack with Angular training</li>
+                        <li><i class="fas fa-check-circle"></i> Designed microservices-based distributed systems with 12 independent services</li>
+                        <li><i class="fas fa-check-circle"></i> Developed responsive Angular SPAs with reactive state management</li>
+                        <li><i class="fas fa-check-circle"></i> Implemented REST APIs, JWT-based security, RBAC &amp; refresh token flows</li>
+                        <li><i class="fas fa-check-circle"></i> Containerized apps with Docker &amp; automated CI/CD via GitHub Actions</li>
+                        <li><i class="fas fa-check-circle"></i> Set up observability stacks: Prometheus, Grafana, Zipkin, Loki</li>
+                        <li><i class="fas fa-check-circle"></i> Designed event-driven architectures with RabbitMQ</li>
+                        <li><i class="fas fa-check-circle"></i> Applied code quality gates with SonarCloud &amp; JaCoCo</li>
+                    </ul>
+                </div>
+
+                <div class="training-col">
+                    <h4 class="gold-h4"><i class="fas fa-microchip"></i> &nbsp;Technologies Covered</h4>
+                    <div class="training-tags">
+                        <span class="training-tag">Java 21</span>
+                        <span class="training-tag">Spring Boot</span>
+                        <span class="training-tag">Spring Cloud</span>
+                        <span class="training-tag">Angular</span>
+                        <span class="training-tag">TypeScript</span>
+                        <span class="training-tag">MySQL</span>
+                        <span class="training-tag">Redis</span>
+                        <span class="training-tag">RabbitMQ</span>
+                        <span class="training-tag">Docker</span>
+                        <span class="training-tag">GitHub Actions</span>
+                        <span class="training-tag">Nginx</span>
+                        <span class="training-tag">Prometheus</span>
+                        <span class="training-tag">Grafana</span>
+                        <span class="training-tag">Zipkin</span>
+                        <span class="training-tag">Loki</span>
+                        <span class="training-tag">SonarCloud</span>
+                        <span class="training-tag">JaCoCo</span>
+                        <span class="training-tag">JWT / RBAC</span>
+                        <span class="training-tag">Microservices</span>
+                        <span class="training-tag">CI/CD</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ══ CERTIFICATIONS ════════════════════════════════════════ -->
+<section id="certifications" class="section mid-bg">
+    <div class="container">
+        <div class="section-title reveal">
+            <span class="eyebrow">Credentials</span>
+            <h2>Certifications</h2>
+            <div class="title-decor"><span class="title-dot"></span></div>
+        </div>
+        <div class="certifications-container">
+
+            <div class="certification-card reveal">
+                <div class="cert-icon-wrap"><i class="fas fa-robot"></i></div>
+                <h3>Building Generative AI-Powered Applications With Python</h3>
+                <p>End-to-end GenAI applications integrating LLMs, prompt engineering, and Python-based AI pipelines for real-world use cases.</p>
+                <div class="cert-meta">
+                    <div class="cert-date"><i class="far fa-calendar-alt"></i> July – Aug 2025</div>
+                    <span class="cert-provider">Coursera / IBM</span>
+                </div>
+            </div>
+
+            <div class="certification-card reveal">
+                <div class="cert-icon-wrap"><i class="fas fa-brain"></i></div>
+                <h3>Generative AI &amp; LLMs: Architecture And Data Preparation</h3>
+                <p>Deep-dived into transformer architectures, tokenization, fine-tuning strategies, and data preprocessing pipelines for LLMs.</p>
+                <div class="cert-meta">
+                    <div class="cert-date"><i class="far fa-calendar-alt"></i> June – July 2025</div>
+                    <span class="cert-provider">Coursera</span>
+                </div>
+            </div>
+
+            <div class="certification-card reveal">
+                <div class="cert-icon-wrap"><i class="fas fa-network-wired"></i></div>
+                <h3>Introduction To Deep Learning &amp; Neural Networks With Keras</h3>
+                <p>Mastered neural network fundamentals, CNNs, RNNs, and deep learning model development with Keras and TensorFlow backends.</p>
+                <div class="cert-meta">
+                    <div class="cert-date"><i class="far fa-calendar-alt"></i> June – July 2025</div>
+                    <span class="cert-provider">Coursera / IBM</span>
+                </div>
+            </div>
+
+            <div class="certification-card reveal">
+                <div class="cert-icon-wrap"><i class="fab fa-docker"></i></div>
+                <h3>IBM DevOps and Software Engineering</h3>
+                <p>Comprehensive DevOps training covering CI/CD, containerization with Docker, agile methodologies, and professional software delivery.</p>
+                <div class="cert-meta">
+                    <div class="cert-date"><i class="far fa-calendar-alt"></i> Sept – Dec 2024</div>
+                    <span class="cert-provider">Coursera / IBM</span>
+                </div>
+            </div>
+
+            <div class="certification-card reveal">
+                <div class="cert-icon-wrap"><i class="fas fa-cloud"></i></div>
+                <h3>Cloud Computing</h3>
+                <p>Practical knowledge of cloud infrastructure, deployment models, serverless computing, and cloud-native services for modern applications.</p>
+                <div class="cert-meta">
+                    <div class="cert-date"><i class="far fa-calendar-alt"></i> July – Dec 2024</div>
+                    <span class="cert-provider">NPTEL / Swayam</span>
+                </div>
+            </div>
+
+            <div class="certification-card reveal">
+                <div class="cert-icon-wrap"><i class="fas fa-database"></i></div>
+                <h3>Database Management System and SQL</h3>
+                <p>Strengthened database design, normalization, complex query writing, and relational database management with SQL.</p>
+                <div class="cert-meta">
+                    <div class="cert-date"><i class="far fa-calendar-alt"></i> May – July 2024</div>
+                    <span class="cert-provider">Board Infinity</span>
+                </div>
+            </div>
+
+            <div class="certification-card reveal">
+                <div class="cert-icon-wrap"><i class="fas fa-code-branch"></i></div>
+                <h3>Dynamic Programming and Greedy Algorithms</h3>
+                <p>Mastered advanced problem-solving techniques, DP paradigms, and systematic approaches to complex computational challenges.</p>
+                <div class="cert-meta">
+                    <div class="cert-date"><i class="far fa-calendar-alt"></i> Mar – April 2024</div>
+                    <span class="cert-provider">Coursera</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ══ PROJECTS ══════════════════════════════════════════════ -->
+<section id="projects" class="section dark-bg">
+    <div class="container">
+        <div class="section-title reveal">
+            <span class="eyebrow">What I've Built</span>
+            <h2>Projects</h2>
+            <div class="title-decor"><span class="title-dot"></span></div>
+        </div>
+
+        <div class="projects-two-col">
+
+            <!-- FounderLink -->
+            <div class="project-card reveal">
+                <div class="project-img">
+                    <span class="project-badge">Featured</span>
+                    <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&w=800&q=80"
+                         alt="FounderLink – Startup Ecosystem Platform">
+                    <div class="project-links">
+                        <a href="https://github.com/kalyanappari" target="_blank" aria-label="GitHub Repo">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>FounderLink – Startup Ecosystem Platform</h3>
+                    <div class="project-period"><i class="far fa-calendar-alt"></i> Feb 2026 – Present</div>
+                    <p>Production-grade cloud platform connecting Founders, Investors &amp; Co-Founders. Built as a <strong>12-service microservices architecture</strong> with Spring Boot, Spring Cloud service discovery, JWT+RBAC security, Angular SPA, RabbitMQ async events, Razorpay payments, Docker CI/CD, and full Prometheus + Grafana + Zipkin observability.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Java 21</span>
+                        <span class="tech-tag">Spring Boot</span>
+                        <span class="tech-tag">Spring Cloud</span>
+                        <span class="tech-tag">Angular</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">Redis</span>
+                        <span class="tech-tag">RabbitMQ</span>
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">GitHub Actions</span>
+                        <span class="tech-tag">Prometheus</span>
+                        <span class="tech-tag">Grafana</span>
+                        <span class="tech-tag">Razorpay</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RAGnitor -->
+            <div class="project-card reveal">
+                <div class="project-img">
+                    <span class="project-badge genai">GenAI</span>
+                    <img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=800&q=80"
+                         alt="RAGnitor – Retrieval-Augmented ChatBot">
+                    <div class="project-links">
+                        <a href="https://github.com/kalyanappari" target="_blank" aria-label="GitHub Repo">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>RAGnitor – Retrieval-Augmented ChatBot</h3>
+                    <div class="project-period"><i class="far fa-calendar-alt"></i> July 2025 – Aug 2025</div>
+                    <p>Multi-user <strong>GenAI chatbot</strong> combining LLMs with document and web-based retrieval using <strong>LangChain &amp; FAISS</strong>. Features dual-mode (chat + RAG), session-based memory, contextual file/URL parsing via BeautifulSoup, Nomic embeddings for semantic search. Deployed on <strong>AWS EC2 with Docker</strong> for low-latency inference.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">LangChain</span>
+                        <span class="tech-tag">Groq LLM</span>
+                        <span class="tech-tag">FAISS</span>
+                        <span class="tech-tag">Nomic</span>
+                        <span class="tech-tag">Streamlit</span>
+                        <span class="tech-tag">BeautifulSoup</span>
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">AWS EC2</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ══ INTERNSHIP ════════════════════════════════════════════ -->
+<section id="internships" class="section mid-bg">
+    <div class="container">
+        <div class="section-title reveal">
+            <span class="eyebrow">Work Experience</span>
+            <h2>Internship</h2>
+            <div class="title-decor"><span class="title-dot"></span></div>
+        </div>
+        <div class="internship-card reveal">
+            <div class="internship-top">
+                <div class="internship-title">
+                    <h3>AI / ML Intern</h3>
+                    <div class="internship-org">
+                        <i class="fas fa-laptop-code"></i>
+                        TechSaksham — Microsoft &amp; SAP | AICTE Partnership Program
+                    </div>
+                </div>
+                <div class="internship-badge">
+                    <i class="fas fa-laptop"></i> Virtual Internship
+                </div>
             </div>
             <div class="internship-details">
                 <ul>
-                    <li><i class="fas fa-check"></i> Developed spam message detection system using ML/NLP</li>
-                    <li><i class="fas fa-check"></i> Implemented classification models with Python</li>
-                    <li><i class="fas fa-check"></i> Enhanced AI skills through guided training sessions</li>
-                    <li><i class="fas fa-check"></i> Gained hands-on experience with real-world datasets</li>
-                    <li><i class="fas fa-check"></i> Completed certification in AI technologies</li>
+                    <li><i class="fas fa-check-circle"></i> Developed a <strong>spam message detection system</strong> using ML/NLP classification techniques</li>
+                    <li><i class="fas fa-check-circle"></i> Implemented and compared multiple classification models with Python and scikit-learn</li>
+                    <li><i class="fas fa-check-circle"></i> Enhanced AI skill set through guided training sessions and industry mentorship</li>
+                    <li><i class="fas fa-check-circle"></i> Gained hands-on experience with real-world datasets and preprocessing pipelines</li>
+                    <li><i class="fas fa-check-circle"></i> Completed AI technologies certification as part of the AICTE fellowship program</li>
                 </ul>
                 <div class="tech-used">
                     <span class="tech-tag">Machine Learning</span>
-                    <span class="tech-tag">Natural Language Processing</span>
+                    <span class="tech-tag">NLP</span>
                     <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Scikit-learn</span>
+                    <span class="tech-tag">Text Classification</span>
                     <span class="tech-tag">AI Foundations</span>
                 </div>
             </div>
@@ -388,108 +674,117 @@
     </div>
 </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-        <div class="container">
-            <div class="section-title">
-                <h2>Contact Me</h2>
-            </div>
-            <div class="contact-container">
-                <div class="contact-info">
-                    <h3>Get In Touch</h3>
-                    <p>Feel free to reach out if you're looking for a developer, have a question, or just want to connect.</p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>Nallamilli, Amalapuram, Konaseema, Andhra Pradesh</span>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <span>asaikalyan2005@gmail.com</span>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-phone-alt"></i>
-                            <span>+191 6301378567</span>
-                        </div>
+<!-- ══ CONTACT ══════════════════════════════════════════════ -->
+<section id="contact" class="section dark-bg">
+    <div class="container">
+        <div class="section-title reveal">
+            <span class="eyebrow">Get in Touch</span>
+            <h2>Contact Me</h2>
+            <div class="title-decor"><span class="title-dot"></span></div>
+        </div>
+        <div class="contact-wrapper">
+            <div class="contact-info reveal">
+                <h3>Let's Connect</h3>
+                <p>Feel free to reach out if you're looking for a Java Full Stack Developer, have a project idea, or just want to network!</p>
+
+                <div class="contact-items">
+                    <div class="contact-item">
+                        <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <span class="contact-item-text">Nallamilli, Amalapuram, Konaseema, Andhra Pradesh</span>
                     </div>
-                    <div class="social-icons">
-                        <a href="https://github.com/kalyanappari"><i class="fab fa-github"></i></a>
-                        <a href="www.linkedin.com/in/kalyanappari"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="https://x.com/KalyanAppari3"><i class="fab fa-twitter"></i></a>
-                        <a href=""><i class="fab fa-instagram"></i></a>
+                    <div class="contact-item">
+                        <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+                        <span class="contact-item-text">asaikalyan2005@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon"><i class="fas fa-phone-alt"></i></div>
+                        <span class="contact-item-text">+91-6301378567</span>
                     </div>
                 </div>
-                <div class="contact-form">
+
+                <div class="social-icons">
+                    <a href="https://github.com/kalyanappari" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/kalyanappari/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://x.com/KalyanAppari3" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="mailto:asaikalyan2005@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <div class="contact-form-wrap reveal">
+                <div class="contact-form-card">
                     <form id="contactForm">
                         <div class="form-group">
                             <label for="name">Your Name</label>
-                            <input type="text" id="name" class="form-control" required>
+                            <input type="text" id="name" class="form-control" placeholder="John Doe" required>
                         </div>
                         <div class="form-group">
                             <label for="email">Your Email</label>
-                            <input type="email" id="email" class="form-control" required>
+                            <input type="email" id="email" class="form-control" placeholder="john@example.com" required>
                         </div>
                         <div class="form-group">
                             <label for="subject">Subject</label>
-                            <input type="text" id="subject" class="form-control" required>
+                            <input type="text" id="subject" class="form-control" placeholder="Collaboration / Opportunity" required>
                         </div>
                         <div class="form-group">
                             <label for="message">Message</label>
-                            <textarea id="message" class="form-control" required></textarea>
+                            <textarea id="message" class="form-control" placeholder="Tell me about your project or opportunity..." required></textarea>
                         </div>
-                        <button type="submit" class="btn">Send Message</button>
+                        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
                     </form>
                 </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-links">
-                    <a href="#home">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#education">Education</a>
-                    <a href="#certifications">Certifications</a>
-                    <a href="#projects">Projects</a>
-                    <a href="#internships">Internships</a>
-                    <a href="#contact">Contact</a>
-                </div>
-                <p class="copyright">&copy; 2025. Built with passion and purpose.</p>
-
+<!-- ══ FOOTER ═══════════════════════════════════════════════ -->
+<footer>
+    <div class="container">
+        <div class="footer-inner">
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#training">Training</a>
+                <a href="#certifications">Certifications</a>
+                <a href="#projects">Projects</a>
+                <a href="#internships">Internship</a>
+                <a href="#contact">Contact</a>
             </div>
+            <p class="copyright">&copy; 2026 <span>N V M Sai Kalyan Appari</span>. Java Full Stack Developer.</p>
         </div>
-    </footer>
+    </div>
+</footer>
 
-    <!-- Back to Top Button -->
-    <div class="back-to-top">
-        <i class="fas fa-arrow-up"></i>
+<!-- ══ BACK TO TOP ══════════════════════════════════════════ -->
+<div class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></div>
+
+<!-- ══ AI CHAT WIDGET ════════════════════════════════════════ -->
+<div class="ai-assistant" id="aiAssistant">
+    <div class="chat-icon" id="chatIcon"><i class="fas fa-robot"></i></div>
+    <div class="chat-window" id="chatWindow">
+        <div class="chat-header">
+            <span><i class="fas fa-robot" style="margin-right:7px;"></i>Ask about Kalyan</span>
+            <button class="close-chat" id="closeChat"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="bot-message">Hi! I'm Kalyan's AI assistant. Ask me about his Java Full Stack skills, Capgemini training, projects, or how to contact him! 🚀</div>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="chatInput" placeholder="Ask anything...">
+            <button class="send-btn" id="sendBtn"><i class="fas fa-paper-plane"></i></button>
+        </div>
     </div>
-    <!-- AI Chat Widget -->
-<div class="ai-assistant">
-    <div class="chat-icon">
-      <i class="fas fa-robot"></i>
-    </div>
-    <div class="chat-window">
-      <div class="chat-header">
-        <span>Ask me about my skills!</span>
-        <button class="close-chat"><i class="fas fa-times"></i></button>
-      </div>
-      <div class="chat-messages">
-        <div class="bot-message">Hi! I'm Kalyan's AI assistant. Ask me about his skills, projects, or experience.</div>
-      </div>
-      <div class="chat-input">
-        <input type="text" placeholder="Type your question...">
-        <button class="send-btn"><i class="fas fa-paper-plane"></i></button>
-      </div>
-    </div>
-  </div>
-    <script src="js/3d-background.js"></script>
-    <script src="js/main.js"></script>
-    <script src="js/typing-animation.js"></script>
-    <script src="js/chatbot.js"></script>
+</div>
+
+<!-- ══ SCRIPTS ════════════════════════════════════════════════ -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.132.2/build/three.min.js"></script>
+<script src="js/3d-background.js"></script>
+<script src="js/main.js"></script>
+<script src="js/typing-animation.js"></script>
+<script src="js/chatbot.js"></script>
 </body>
 </html>
-
