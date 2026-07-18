@@ -135,7 +135,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // ── Typing Animation (name) ────────────────────────────────
     const nameEl  = document.getElementById('animated-name');
-    const names   = ['Sai Kalyan', 'a Developer', 'a Builder'];
+    const names   = ['Sai Kalyan', 'Java Full Stack Developer', 'Software Engineer'];
     let nameIndex = 0;
     let charIndex = 0;
     let isDeleting = false;
